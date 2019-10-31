@@ -37,3 +37,8 @@
     * График любых характеристик (звонков, показаний и т.п.)
 
 Пример внешнего вида приложения:
+![](https://raw.githubusercontent.com/erpico/hr/master/dashboard.png)
+![](https://raw.githubusercontent.com/erpico/hr/master/table.png)
+
+Пример данных в БД:
+[https://github.com/erpico/hr/blob/master/dump.sql](https://github.com/erpico/hr/blob/master/dump.sql)
