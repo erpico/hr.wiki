@@ -42,3 +42,11 @@
 
 Пример данных в БД:
 [https://github.com/erpico/hr/blob/master/dump.sql](https://github.com/erpico/hr/blob/master/dump.sql)
+
+Можно использовать Slim 3 с минимальной ORM или вовсе без.  
+Например этот скелетон:  
+https://github.com/slimphp/Slim-Skeleton/tree/3.1.8
+
+Webix так же может быть основан как на любой из демок, так и собран самостоятельно.
+Пример демки:  
+https://github.com/webix-hub/webix-adminapp-demo
